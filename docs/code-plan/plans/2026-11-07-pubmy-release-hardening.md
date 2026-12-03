@@ -123,7 +123,7 @@ flowchart TD
 - [x] AC-2: `release-skill.yml` runs `scripts/release-check.ts "$GITHUB_REF_NAME" dist/pubmy-skill.zip` after packing and before `gh release create`.
 - [x] AC-3: `scripts/readme-install.test.ts` runs the README per-project bash (PowerShell on Windows) block with its placeholder replaced by a temp project folder, and both project folders hold `pubmy/SKILL.md`; the README no longer says only the home-folder install was tested.
 - [x] AC-4: `plugin.json` `icon` points to `./assets/icon.png`, a 512x512 PNG; `claude plugin validate .` passes with no icon warning.
-- [ ] AC-5: plan `2026-11-07-pubmy-install-methods` reaches readiness READY with T7 ticked from a runner log and is set `Complete` at the owner's `Close plan` answer; after merge `plan-sync` closes issue #13.
+- [x] AC-5: plan `2026-11-07-pubmy-install-methods` reaches readiness READY with T7 ticked from a runner log and is set `Complete` at the owner's `Close plan` answer; after merge `plan-sync` closes issue #13.
 
 **Traceability:**
 
@@ -189,7 +189,7 @@ flowchart TD
 - [x] T4 install-methods plan: closeout runner (T1-T5, T7 SKIPPED-IDEMPOTENT; T6 exit 127 after the CLI uninstall, hook updated), `plan-mark-done` ticked T7, readiness READY exit 0 (re-run READY), owner answered Close plan = Mark Complete; README release rule written
 - [x] Parent diff audit + independent review: round 1 not correct (5 findings), round 2 correct; fresh Colab tests exit 0 (30 pass, 0 fail), typecheck exit 0, local plugin-manifest exit 0 (6 pass), readme tests exit 0 (11 pass)
 - [x] PR #16 opened; `gh pr checks 16 --watch` exit 0 (install ubuntu, macos, windows incl. the per-project blocks, and dev-setup with the new release tests); release simulation on PR head e6217dc (local, Colab slots held by another session): `bun scripts/release-check.ts v0.1.0 dist/pubmy-skill.zip` exit 0, `... v0.1.1 ...` exit 1 naming both versions
-- [ ] PR merged (owner), issue #13 closed by plan-sync
+- [x] PR merged (owner), issue #13 closed by plan-sync
 - [x] Debt sweep: owner chose F1 (install deps in the main checkout): `bun install --frozen-lockfile` in `~/Proyek/pubmy` exit 0; readiness of the install-methods plan on main without `--cwd` now runs T1-T5 as DONE (were OPEN on failed imports). plan-cost gap reported, not fixed (vivera tool). Ledger `docs/code-plan/2026-11-07-pubmy-release-hardening-learning-ledger.md`, MEMORY.md M12 M13)
 
 ## Task T1: release smoke test and tag/version check
