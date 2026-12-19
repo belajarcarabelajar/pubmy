@@ -7,13 +7,13 @@
     "packages/*",
     "apps/*"
   ],
-  "packageManager": "bun@1.4.5",
+  "packageManager": "bun@1.5.0",
   "scripts": {
     "typecheck": "tsc --noEmit -p tsconfig.json"
   },
   "devDependencies": {
-    "@types/bun": "^1.4.5",
-    "typescript": "^7.0.2",
+    "@types/bun": "^1.5.0",
+    "typescript": "^7.1.2",
     "@pubmy/core": "workspace:*",
     "fflate": "0.8",
     "pdf-lib": "1.17.1",
