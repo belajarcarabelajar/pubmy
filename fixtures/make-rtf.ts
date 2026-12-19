@@ -17,7 +17,7 @@ export function makeRtfText(): string {
     String.raw`{\*\generator Pubmy fixture;}`,
     String.raw`{\info{\title Fixture RTF}{\author Pubmy}}`,
     String.raw`\pard\outlinelevel0\b Chapter One\b0\par`,
-    String.raw`\pard Plain text with \b bold\b0 and \i italic\i0 words, caf\'e9 and 荤?uro.\par`,
+    String.raw`\pard Plain text with \b bold\b0 and \i italic\i0 words, caf\'e9 and \u8364?uro.\par`,
     String.raw`\pard{\listtext\'95\tab}\ls1 First item\par`,
     String.raw`\pard{\listtext\'95\tab}\ls1 Second item\par`,
     String.raw`\pard\outlinelevel0 Chapter Two\par`,

@@ -27,7 +27,7 @@ const EXPECTED_FAILURE: Record<string, FailureCode> = {
   "encrypted.pdf": "READ_FAILED",
 };
 
-function run(cmd: string[]): number {
+function run(cmd: string[]): number | null {
   console.log(`$ ${cmd.join(" ")}`);
   return Bun.spawnSync(cmd, { cwd: root, stdout: "inherit", stderr: "inherit" }).exitCode;
 }

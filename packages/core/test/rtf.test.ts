@@ -21,7 +21,7 @@ describe("RTF reader", () => {
   });
 
   test("decodes \\u escapes and skips the fallback character", () => {
-    expect(html(String.raw`荤?uro\par`)).toBe("<p>€uro</p>");
+    expect(html(String.raw`\u8364?uro\par`)).toBe("<p>€uro</p>");
   });
 
   test("honours \\uc0 by skipping no fallback", () => {
@@ -102,7 +102,7 @@ describe("RTF reader", () => {
   });
 
   test("leaves out hidden \\u and \\'hh characters and hidden symbols", () => {
-    expect(html(String.raw`a {\v 荤?\'e9\emdash\tab} b\par`)).toBe("<p>a  b</p>");
+    expect(html(String.raw`a {\v \u8364?\'e9\emdash\tab} b\par`)).toBe("<p>a  b</p>");
   });
 
   test("reads the title from the info group", () => {
